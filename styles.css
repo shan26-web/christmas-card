@@ -1,0 +1,152 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #171313;
+    font-family: Georgia, serif;
+    padding: 25px;
+}
+
+/* INVITATION CARD */
+.card {
+    width: 430px;
+    max-width: 100%;
+    background: #080707;
+    border: 5px double #c9ad86;
+    border-radius: 15px;
+    padding: 35px 25px;
+    text-align: center;
+    color: #e9d8bd;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+}
+
+/* TOP DECORATION */
+.card::before {
+    content: "❄  ✦  ❄  ✦  ❄";
+    display: block;
+    color: #b51f2b;
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin-bottom: 25px;
+}
+
+/* INTRODUCTION */
+.top-text {
+    color: #c9ad86;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+/* MAIN HEADING */
+h1 {
+    color: #c51f32;
+    font-size: 48px;
+    margin: 15px 0 5px;
+    text-shadow: 2px 3px 8px #4a1010;
+}
+
+.year {
+    color: #e9d8bd;
+    font-size: 27px;
+    letter-spacing: 10px;
+}
+
+/* CHRISTMAS TREE */
+.tree {
+    font-size: 90px;
+    margin: 20px 0;
+}
+
+/* DIVIDER */
+.divider {
+    color: #c51f32;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* INVITATION MESSAGE */
+.invitation {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+/* CELEBRATION HEADING */
+.highlight {
+    color: #c51f32;
+    font-size: 23px;
+    margin: 20px 0;
+}
+
+/* EVENT DETAILS */
+.details {
+    border-top: 1px solid #c9ad86;
+    border-bottom: 1px solid #c9ad86;
+    padding: 18px 5px;
+    margin: 20px 0;
+    line-height: 2.2;
+    font-size: 15px;
+}
+
+.details strong {
+    color: #c9ad86;
+}
+
+/* FINAL MESSAGE */
+.message {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.footer {
+    color: #c9ad86;
+    font-style: italic;
+    font-size: 15px;
+    margin: 20px 0;
+}
+
+/* CLOSING TEXT */
+h3 {
+    color: #c51f32;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+/* BOTTOM DECORATION */
+.card::after {
+    content: "❄  ✦  ❄  ✦  ❄";
+    display: block;
+    color: #b51f2b;
+    font-size: 20px;
+    letter-spacing: 8px;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .invitation {
+        font-size: 15px;
+    }
+}
